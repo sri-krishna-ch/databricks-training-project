@@ -1,0 +1,101 @@
+Student_ID,Age,Gender,Education_Level,City,AI_Tool_Used,Daily_Usage_Hours,Purpose,Impact_on_Grades,Satisfaction_Level
+1,15,Female,School,Delhi,ChatGPT,0.8,Writing,Slight Decline,Low
+2,15,Female,College,Bangalore,Copilot,1.6,Learning,No Change,High
+3,16,Female,College,Bangalore,ChatGPT,1.8,Research,Improved,Low
+4,22,Male,University,Mumbai,ChatGPT,4.2,Learning,Improved,High
+5,16,Male,School,Bangalore,ChatGPT,1.8,Coding,Improved,Medium
+6,15,Female,School,Bangalore,Grammarly,4.1,Learning,Improved,Low
+7,19,Male,School,Hyderabad,Copilot,2,Research,Slight Decline,Low
+8,25,Male,University,Mumbai,Grammarly,4.2,Coding,Slight Decline,High
+9,20,Male,University,Mumbai,Gemini,3.2,Homework,Slight Decline,Medium
+10,21,Male,College,Delhi,Grammarly,3.6,Writing,No Change,Low
+11,22,Female,College,Bangalore,Grammarly,3.9,Writing,No Change,Medium
+12,20,Male,College,Bangalore,ChatGPT,3.4,Research,Slight Decline,High
+13,20,Male,School,Bangalore,Gemini,0.7,Coding,Improved,High
+14,16,Female,College,Bangalore,Gemini,4.8,Homework,No Change,Medium
+15,23,Male,University,Bangalore,Copilot,3.7,Homework,Improved,High
+16,16,Female,University,Hyderabad,Grammarly,1.1,Writing,No Change,High
+17,16,Male,University,Mumbai,ChatGPT,0.7,Homework,No Change,Medium
+18,22,Male,University,Delhi,ChatGPT,4.9,Coding,Improved,Low
+19,20,Female,School,Bangalore,ChatGPT,4.1,Research,No Change,Low
+20,22,Male,School,Bangalore,Gemini,5,Homework,No Change,High
+21,21,Male,School,Hyderabad,Grammarly,5.2,Homework,Slight Decline,Low
+22,21,Male,School,Hyderabad,Grammarly,2.7,Coding,Slight Decline,Medium
+23,25,Female,School,Hyderabad,Gemini,0.6,Research,No Change,High
+24,16,Male,University,Hyderabad,Grammarly,1.3,Learning,Slight Decline,High
+25,21,Female,College,Delhi,ChatGPT,5.5,Homework,Improved,Low
+26,16,Female,University,Bangalore,ChatGPT,1.8,Homework,No Change,High
+27,19,Male,School,Delhi,Notion AI,1.1,Writing,Improved,High
+28,20,Male,School,Kolkata,Copilot,4.8,Coding,No Change,Low
+29,16,Male,School,Bangalore,ChatGPT,2.3,Homework,Improved,Medium
+30,21,Male,School,Bangalore,Grammarly,0.7,Writing,Slight Decline,Medium
+31,15,Male,University,Mumbai,Gemini,3.2,Research,Improved,High
+32,16,Female,College,Kolkata,Gemini,4,Research,Slight Decline,Low
+33,22,Male,School,Mumbai,Copilot,1.8,Writing,No Change,High
+34,15,Male,University,Hyderabad,Gemini,3.6,Research,Improved,High
+35,23,Female,School,Bangalore,Gemini,1.4,Coding,Improved,High
+36,20,Male,University,Kolkata,Copilot,4.8,Coding,Improved,Low
+37,15,Female,College,Mumbai,Gemini,4.3,Coding,Slight Decline,Low
+38,25,Female,School,Kolkata,ChatGPT,0.7,Coding,Improved,Low
+39,20,Female,College,Kolkata,Gemini,2.3,Learning,No Change,Medium
+40,19,Male,University,Kolkata,Grammarly,5,Research,Slight Decline,High
+41,18,Female,School,Delhi,Copilot,0.8,Writing,No Change,Low
+42,20,Female,College,Delhi,Grammarly,3.4,Learning,Slight Decline,Low
+43,25,Female,School,Mumbai,Gemini,0.9,Homework,Slight Decline,Medium
+44,18,Male,School,Mumbai,Copilot,5.5,Coding,No Change,Medium
+45,23,Female,School,Hyderabad,Copilot,4.3,Homework,Improved,Low
+46,15,Female,College,Bangalore,Notion AI,3.6,Learning,Slight Decline,Low
+47,23,Male,School,Hyderabad,Gemini,3.2,Coding,Improved,Low
+48,19,Female,School,Delhi,ChatGPT,0.8,Homework,No Change,Medium
+49,19,Female,School,Kolkata,ChatGPT,5.5,Coding,Improved,High
+50,25,Female,College,Delhi,Gemini,2.3,Research,No Change,Low
+51,25,Female,University,Kolkata,Notion AI,1.9,Research,Improved,Medium
+52,16,Female,University,Delhi,Notion AI,0.7,Learning,Improved,Medium
+53,23,Female,School,Mumbai,ChatGPT,4.3,Homework,Slight Decline,Medium
+54,25,Female,School,Hyderabad,Grammarly,2.5,Research,No Change,Medium
+55,17,Female,School,Bangalore,Grammarly,1.9,Research,No Change,Medium
+56,25,Female,School,Mumbai,Notion AI,2.2,Learning,Slight Decline,High
+57,17,Female,School,Kolkata,Gemini,0.8,Writing,Improved,Low
+58,16,Male,School,Delhi,Grammarly,3.8,Homework,Improved,Low
+59,18,Male,University,Hyderabad,Grammarly,4.5,Homework,Improved,Low
+60,21,Female,College,Delhi,Notion AI,3,Research,Improved,Medium
+61,19,Male,College,Hyderabad,Notion AI,3.1,Learning,Slight Decline,High
+62,15,Female,School,Delhi,ChatGPT,5.9,Coding,Improved,High
+63,16,Female,College,Delhi,Grammarly,2.5,Coding,No Change,Low
+64,22,Male,School,Kolkata,Copilot,3.2,Homework,No Change,Medium
+65,23,Male,College,Bangalore,Gemini,1.4,Research,No Change,Low
+66,23,Female,School,Kolkata,Copilot,0.6,Homework,No Change,Medium
+67,22,Male,School,Kolkata,Copilot,3.3,Writing,Slight Decline,High
+68,19,Male,School,Bangalore,Grammarly,4.2,Homework,Improved,Medium
+69,18,Male,University,Delhi,Copilot,4.2,Learning,Improved,High
+70,16,Male,School,Bangalore,Notion AI,1,Homework,No Change,Medium
+71,19,Male,School,Hyderabad,Grammarly,3,Learning,Slight Decline,Low
+72,19,Female,College,Kolkata,Gemini,5.8,Learning,No Change,High
+73,15,Male,University,Kolkata,Notion AI,4.7,Homework,No Change,Low
+74,22,Male,School,Bangalore,Notion AI,4.7,Writing,Improved,Low
+75,16,Male,University,Delhi,Grammarly,4,Coding,Slight Decline,Low
+76,23,Male,University,Bangalore,Copilot,2,Learning,Improved,Medium
+77,19,Female,College,Hyderabad,ChatGPT,5.7,Coding,Improved,Medium
+78,16,Female,College,Delhi,Grammarly,3.2,Research,No Change,Medium
+79,19,Male,College,Mumbai,Notion AI,1.7,Learning,No Change,Low
+80,16,Male,School,Mumbai,Notion AI,4.9,Research,Improved,Low
+81,25,Female,University,Delhi,ChatGPT,0.6,Learning,Improved,Medium
+82,16,Male,College,Kolkata,Gemini,4.7,Research,Slight Decline,Medium
+83,23,Male,University,Bangalore,Gemini,1.9,Homework,No Change,Low
+84,17,Male,College,Delhi,Grammarly,5.2,Learning,Slight Decline,Low
+85,25,Female,College,Hyderabad,Notion AI,1.7,Coding,No Change,High
+86,19,Male,College,Mumbai,Gemini,0.5,Coding,No Change,Low
+87,17,Female,University,Delhi,Copilot,5.6,Research,Slight Decline,Medium
+88,20,Female,College,Bangalore,ChatGPT,3.3,Homework,Improved,Low
+89,15,Female,School,Bangalore,ChatGPT,5,Learning,Improved,High
+90,15,Female,University,Hyderabad,Copilot,1.9,Research,Slight Decline,Medium
+91,16,Female,College,Hyderabad,Copilot,3.9,Writing,No Change,Low
+92,16,Female,University,Delhi,Grammarly,3,Learning,Improved,Medium
+93,21,Male,School,Bangalore,Notion AI,2.4,Coding,Improved,High
+94,21,Female,School,Hyderabad,Grammarly,3.9,Homework,Improved,Low
+95,23,Male,School,Bangalore,Gemini,5,Research,Improved,High
+96,16,Female,School,Bangalore,Grammarly,5,Learning,Slight Decline,Medium
+97,25,Female,School,Kolkata,Gemini,1.9,Writing,No Change,Medium
+98,17,Female,College,Kolkata,Gemini,2.9,Writing,No Change,Low
+99,15,Female,College,Delhi,Notion AI,3.6,Homework,Slight Decline,High
+100,24,Female,School,Bangalore,Gemini,2.7,Learning,Improved,High
